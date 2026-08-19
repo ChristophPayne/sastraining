@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_numeric_count_example",
+  "source_file": "numeric_count_example.sql",
+  "source_blob_sha": "270fe4e6a83dfdfd82672dea37933327da1fdd47",
+  "source_commit": "02661747b740c7160f219e3f910dc90e690a88d9",
+  "notes": "Correlated-subquery SELECT (per-column SUM aliased C1-C6 plus a grand Total) exercised via PROC SQL. Source was plain vendor-neutral SQL with no PROC SQL wrapper and no table-creation statement (numbers was expected to already exist as a table/dataset from numbers.csv); wrapped verbatim in PROC SQL/QUIT and preceded by a DATA step that loads all 6 rows of the sibling numbers.csv inline via DATALINES. The SELECT statement itself, including every subquery and alias, is byte-identical to the source .sql file. Verified the totals (422,272,464,247,333,411 / grand total 2149) against the source CSV by hand."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_salesdata_createvariables",
+  "source_file": "salesdata_createvariables.sas",
+  "source_blob_sha": "25a3b2281f419e29a858927cefe8628995179c63",
+  "source_commit": "02661747b740c7160f219e3f910dc90e690a88d9",
+  "notes": "PROC FREQ + array-driven DATA step (do over, dummy-init pattern) + PROC CONTENTS + PROC MEANS over simple_salesdata. Original PROC IMPORT read a local absolute CSV path (/home/paynechristopher/EPG194/...); replaced with an inline DATALINES sample (first 30 of 50 rows from the sibling simple_salesdata.csv) since the shipped runner uploads no data files. Logic, array structure, and labels are unmodified from the author's script."
+}

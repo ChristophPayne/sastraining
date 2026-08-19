@@ -1,0 +1,82 @@
+                                                   The FREQ Procedure
+
+                        Cumulative
+Item_1     Frequency    Frequency
+-------------------------------------
+Bike               4            4
+Chair              6           10
+Desk               4           14
+Heater             2           16
+Lamp               2           18
+Mailbox            3           21
+Piano              2           23
+Shelf              5           28
+Table              1           29
+Toaster            1           30
+
+                        Cumulative
+Item_2     Frequency    Frequency
+-------------------------------------
+Bike               4            4
+Chair              5            9
+Desk               4           13
+Heater             1           14
+Lamp               2           16
+Mailbox            3           19
+Table              3           22
+Toaster            8           30
+
+                        Cumulative
+Item_3     Frequency    Frequency
+-------------------------------------
+Bike               3            3
+Chair              4            7
+Desk               5           12
+Lamp               5           17
+Mailbox            2           19
+Shelf              1           20
+Table              1           21
+Toaster            9           30
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sastrain.sales_variables
+Observations:  30
+Variables:     19
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format  Label
+---  -----------------  ----  -----  ------  -------------------------------
+  1  applicancecash     Char      8          Applicances - Paid Cash
+  2  bikecash           Char      8          Bike - Paid Cash
+  3  furniturecash      Char      8          Furniture - Paid Cash
+  4  id                  Num      8          
+  5  Item_1             Char     10          
+  6  Item_2             Char     10          
+  7  Item_3             Char     10          
+  8  mailboxcash        Char      8          Mailbox - Paid Cash
+  9  Payment_Method     Char      6          
+ 10  pianocash          Char      8          Piano - Paid Cash
+ 11  pianonowar         Char      8          Purchased Piano - No Warranty
+ 12  pianowar           Char      8          Purchased Piano - Warranty
+ 13  Purchase_Date      Char      8          
+ 14  Purchase_Warranty  Char     14          
+ 15  Sale_Price_1        Num      8          
+ 16  Sale_Price_2        Num      8          
+ 17  Sale_Price_3        Num      8          
+ 18  toasternowar       Char      8          Purchased Toaster - No Warranty
+ 19  toasterwar         Char      8          Purchased Toaster - Warranty
+
+-------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable            N           Mean        Minimum        Maximum         Median          Range        Std Dev    Variance
+ ---------------------------------------------------------------------------------------------------------------------------
+ Sale_Price_1       30      4.6666667      1.0000000     10.0000000      4.0000000      9.0000000      2.8202877   7.9540230
+ Sale_Price_2       30      4.0000000      0.0000000     10.0000000      4.0000000     10.0000000      2.7037649   7.3103448
+ Sale_Price_3       30      5.1333333      0.0000000     10.0000000      5.0000000     10.0000000      2.6747005   7.1540230
+ ---------------------------------------------------------------------------------------------------------------------------
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_purchase_warranty_corr",
+  "source_file": "Purchase_Warranty_corr.sas",
+  "source_blob_sha": "0d3123ccfd8523f0c3ecce9f4b22e27249f5bde1",
+  "source_commit": "02661747b740c7160f219e3f910dc90e690a88d9",
+  "notes": "PROC CONTENTS + character-to-numeric recode via PROC SQL UPDATE (4 WHERE-clause passes) + INPUT(...,best1.) conversion + PROC CORR with plots=matrix. Original script assumed sastrain.simple_salesdata_warranty already existed from a prior session (its opening PROC CONTENTS referenced it before the DATA step that creates it); adapted to seed sastrain.simple_salesdata inline via DATALINES first and point the diagnostic PROC CONTENTS at that starting dataset, matching the script's own stated intent ('verify var data types after each conv. step'). All conversion/correlation logic and comments are unmodified."
+}
