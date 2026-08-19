@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T00:00:00Z",
+  "_captured_run_id": "r_0499311d96c74ac297f62e18cb92bc42",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.numbers (6 rows, 6 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": ["422", "272", "464", "247", "333", "411", "2149"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

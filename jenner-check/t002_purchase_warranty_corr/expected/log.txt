@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library SASTRAIN assigned path=/tmp/work/r_21f56b79735849ed970d4d5a9ff3540a/work/40c8c500-9f7b-482c-949c-f421fb760917.
+NOTE: DATA sastrain.simple_salesdata
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote sastrain.simple_salesdata (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=sastrain.simple_salesdata
+
+NOTE: PROC CONTENTS completed: 20 observations, 5 variables
+NOTE: DATA sastrain.simple_salesdata_warranty
+
+
+NOTE: Read 20 rows from sastrain.simple_salesdata.
+NOTE: Wrote sastrain.simple_salesdata_warranty (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: 20 row(s) updated in sastrain.simple_salesdata_warranty.
+NOTE: 20 row(s) updated in sastrain.simple_salesdata_warranty.
+NOTE: 20 row(s) updated in sastrain.simple_salesdata_warranty.
+NOTE: 20 row(s) updated in sastrain.simple_salesdata_warranty.
+NOTE: PROC SQL statement used.
+NOTE: DATA sastrain.simple_salesdata_warranty
+
+
+NOTE: Read 20 rows from sastrain.simple_salesdata_warranty.
+NOTE: Wrote sastrain.simple_salesdata_warranty (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CORR data=sastrain.simple_salesdata_warranty
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.

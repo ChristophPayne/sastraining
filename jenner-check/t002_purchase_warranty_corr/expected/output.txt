@@ -1,0 +1,35 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sastrain.simple_salesdata
+Observations:  20
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format  Label
+---  -----------------  ----  -----  ------  -----
+  1  id                  Num      8          
+  2  Purchase_Warranty  Char     14          
+  3  Sale_Price_1        Num      8          
+  4  Sale_Price_2        Num      8          
+  5  Sale_Price_3        Num      8          
+
+-------------------------------------------------------------------------------
+
+                    The CORR Procedure
+          3 Variables:    Sale_Price_1   Sale_Price_2   Sale_Price_3
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Sale_Price_1        20   5.15000   2.97843  103.00000   1.00000  10.00000
+Sale_Price_2        20   3.80000   2.98417   76.00000   0.00000  10.00000
+Sale_Price_3        20   6.00000   2.63579  120.00000   0.00000  10.00000
+purchase_wty        20   0.65000   0.87509   13.00000   0.00000   3.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+            Sale_Price_1  Sale_Price_2  Sale_Price_3
+--------  --------  --------  --------
+purchase_wty   0.08178   0.33456  -0.13691
+            0.7318    0.1494    0.5649
